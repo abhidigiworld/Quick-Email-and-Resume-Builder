@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - Create Professional ATS-Friendly Resumes</title>
+    <meta name="description" content="Build professional, ATS-optimized resumes with our easy-to-use template system. Perfect for freshers and experienced professionals.">
+    <meta name="keywords" content="resume builder, ATS friendly, professional resume, CV maker, job application">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%239333ea'><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z'/><path d='M14 2v6h6'/><path d='M16 13H8'/><path d='M16 17H8'/><path d='M10 9H8'/></svg>">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="resume-styles.css">
+    
+    <!-- HTML2PDF for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="resume-builder-container">
+        <!-- Header -->
+        <header class="resume-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <a href="index.html" class="back-link">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Email Generator
+                    </a>
+                    <h1><i class="fas fa-file-alt"></i> Professional Resume Builder</h1>
+                </div>
+                <div class="header-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Progress Indicator -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-steps">
+                <div class="step active" data-step="1">
+                    <i class="fas fa-palette"></i>
+                    <span>Choose Template</span>
+                </div>
+                <div class="step" data-step="2">
+                    <i class="fas fa-edit"></i>
+                    <span>Fill Details</span>
+                </div>
+                <div class="step" data-step="3">
+                    <i class="fas fa-eye"></i>
+                    <span>Preview & Download</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="resume-main">
+            <!-- Step 1: Template Selection -->
+            <section id="templateSelection" class="step-content active">
+                <div class="step-header">
+                    <h2>🎨 Choose Your Resume Template</h2>
+                    <p>Select a professional, ATS-friendly template that matches your career level and industry</p>
+                </div>
+                
+                <div class="template-grid">
+                    <!-- Template 1: Classic Professional -->
+                    <div class="template-card" data-template="classic">
+                        <div class="template-preview">
+                            <div class="preview-header">
+                                <div class="preview-name">Your Name</div>
+                                <div class="preview-title">Professional Title</div>
+                            </div>
+                            <div class="preview-content">
+                                <div class="preview-section">
+                                    <div class="preview-section-title">EXPERIENCE</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line long"></div>
+                                        <div class="preview-line medium"></div>
+                                        <div class="preview-line short"></div>
+                                    </div>
+                                </div>
+                                <div class="preview-section">
+                                    <div class="preview-section-title">SKILLS</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line medium"></div>
+                                        <div class="preview-line short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-info">
+                            <h3>Classic Professional</h3>
+                            <p>Clean, traditional format perfect for all industries</p>
+                            <div class="template-tags">
+                                <span class="tag">ATS Optimized</span>
+                                <span class="tag">All Industries</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Template 2: Modern Creative -->
+                    <div class="template-card" data-template="modern">
+                        <div class="template-preview modern-preview">
+                            <div class="preview-sidebar">
+                                <div class="preview-photo"></div>
+                                <div class="preview-section">
+                                    <div class="preview-section-title">CONTACT</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line short"></div>
+                                        <div class="preview-line medium"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="preview-main">
+                                <div class="preview-header">
+                                    <div class="preview-name">Your Name</div>
+                                    <div class="preview-title">Professional Title</div>
+                                </div>
+                                <div class="preview-content">
+                                    <div class="preview-section">
+                                        <div class="preview-section-title">EXPERIENCE</div>
+                                        <div class="preview-lines">
+                                            <div class="preview-line long"></div>
+                                            <div class="preview-line medium"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-info">
+                            <h3>Modern Creative</h3>
+                            <p>Contemporary design with photo and sidebar layout</p>
+                            <div class="template-tags">
+                                <span class="tag">Creative Fields</span>
+                                <span class="tag">With Photo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Template 3: Executive Premium -->
+                    <div class="template-card" data-template="executive">
+                        <div class="template-preview executive-preview">
+                            <div class="preview-header executive-header">
+                                <div class="preview-name">Your Name</div>
+                                <div class="preview-title">Executive Position</div>
+                                <div class="preview-contact">
+                                    <div class="preview-line short"></div>
+                                </div>
+                            </div>
+                            <div class="preview-content">
+                                <div class="preview-section">
+                                    <div class="preview-section-title">EXECUTIVE SUMMARY</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line long"></div>
+                                        <div class="preview-line long"></div>
+                                        <div class="preview-line medium"></div>
+                                    </div>
+                                </div>
+                                <div class="preview-section">
+                                    <div class="preview-section-title">LEADERSHIP EXPERIENCE</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line long"></div>
+                                        <div class="preview-line medium"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-info">
+                            <h3>Executive Premium</h3>
+                            <p>Sophisticated design for senior-level positions</p>
+                            <div class="template-tags">
+                                <span class="tag">Senior Level</span>
+                                <span class="tag">Executive</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Template 4: Fresher Friendly -->
+                    <div class="template-card" data-template="fresher">
+                        <div class="template-preview fresher-preview">
+                            <div class="preview-header">
+                                <div class="preview-name">Your Name</div>
+                                <div class="preview-title">Recent Graduate</div>
+                            </div>
+                            <div class="preview-content">
+                                <div class="preview-section">
+                                    <div class="preview-section-title">OBJECTIVE</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line long"></div>
+                                        <div class="preview-line medium"></div>
+                                    </div>
+                                </div>
+                                <div class="preview-section">
+                                    <div class="preview-section-title">EDUCATION</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line long"></div>
+                                        <div class="preview-line short"></div>
+                                    </div>
+                                </div>
+                                <div class="preview-section">
+                                    <div class="preview-section-title">PROJECTS</div>
+                                    <div class="preview-lines">
+                                        <div class="preview-line medium"></div>
+                                        <div class="preview-line short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="template-info">
+                            <h3>Fresher Friendly</h3>
+                            <p>Perfect for new graduates and entry-level positions</p>
+                            <div class="template-tags">
+                                <span class="tag">Entry Level</span>
+                                <span class="tag">Graduates</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-actions">
+                    <button id="continueToForm" class="btn btn-primary disabled">
+                        Continue to Form
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Step 2: Form Filling -->
+            <section id="formFilling" class="step-content">
+                <div class="form-container">
+                    <div class="form-sidebar">
+                        <div class="selected-template-preview" id="selectedTemplatePreview">
+                            <!-- Template preview will be inserted here -->
+                        </div>
+                        <div class="form-progress">
+                            <h4>Form Progress</h4>
+                            <div class="progress-items">
+                                <div class="progress-item">
+                                    <i class="fas fa-user"></i>
+                                    <span>Personal Info</span>
+                                    <i class="fas fa-check success hidden"></i>
+                                </div>
+                                <div class="progress-item">
+                                    <i class="fas fa-briefcase"></i>
+                                    <span>Experience</span>
+                                    <i class="fas fa-check success hidden"></i>
+                                </div>
+                                <div class="progress-item">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Education</span>
+                                    <i class="fas fa-check success hidden"></i>
+                                </div>
+                                <div class="progress-item">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Skills</span>
+                                    <i class="fas fa-check success hidden"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-main">
+                        <div class="step-header">
+                            <h2>📝 Fill Your Details</h2>
+                            <p>Provide your information to create a professional, ATS-optimized resume</p>
+                            
+                            <!-- Sample Data Controls -->
+                            <div class="sample-data-controls">
+                                <div class="sample-data-info">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>Use sample data to see how your resume will look, then edit with your own information</span>
+                                </div>
+                                <div class="sample-data-buttons">
+                                    <button type="button" id="fillSampleData" class="btn btn-secondary sample-btn">
+                                        <i class="fas fa-magic"></i>
+                                        Fill Sample Data
+                                    </button>
+                                    <button type="button" id="clearFormData" class="btn btn-outline clear-btn">
+                                        <i class="fas fa-eraser"></i>
+                                        Clear Form
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form id="resumeForm" class="resume-form">
+                            <!-- Dynamic form fields will be generated here -->
+                        </form>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="goToStep(1)">
+                                <i class="fas fa-arrow-left"></i>
+                                Back to Templates
+                            </button>
+                            <button type="button" id="generateResume" class="btn btn-primary">
+                                Generate Resume
+                                <i class="fas fa-magic"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Preview & Download -->
+            <section id="previewDownload" class="step-content">
+                <div class="step-header">
+                    <h2>👁️ Preview & Download</h2>
+                    <p>Review your professional resume and download in your preferred format</p>
+                </div>
+                
+                <div class="preview-container">
+                    <div class="preview-sidebar">
+                        <div class="preview-actions">
+                            <h3>Download Options</h3>
+                            <button id="downloadPDF" class="download-btn pdf">
+                                <i class="fas fa-file-pdf"></i>
+                                Download PDF
+                            </button>
+                            <button id="printResume" class="download-btn print">
+                                <i class="fas fa-print"></i>
+                                Print Resume
+                            </button>
+                            <button id="shareResume" class="download-btn share">
+                                <i class="fas fa-share-alt"></i>
+                                Share Resume
+                            </button>
+                        </div>
+
+                        <div class="ats-score">
+                            <h4>ATS Compatibility</h4>
+                            <div class="score-display">
+                                <div class="score-circle">
+                                    <span class="score-number">95%</span>
+                                </div>
+                                <div class="score-details">
+                                    <div class="score-item">
+                                        <i class="fas fa-check text-success"></i>
+                                        <span>Keyword Optimized</span>
+                                    </div>
+                                    <div class="score-item">
+                                        <i class="fas fa-check text-success"></i>
+                                        <span>Proper Formatting</span>
+                                    </div>
+                                    <div class="score-item">
+                                        <i class="fas fa-check text-success"></i>
+                                        <span>Standard Sections</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="preview-controls">
+                            <button type="button" class="btn btn-secondary" onclick="goToStep(2)">
+                                <i class="fas fa-edit"></i>
+                                Edit Details
+                            </button>
+                            <button type="button" class="btn btn-success" onclick="createNewResume()">
+                                <i class="fas fa-plus"></i>
+                                Create New Resume
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="preview-main">
+                        <div class="resume-preview" id="resumePreview">
+                            <!-- Generated resume will appear here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Loading Overlay -->
+        <div id="loadingOverlay" class="loading-overlay hidden">
+            <div class="loading-content">
+                <div class="loading-spinner"></div>
+                <h3>Generating Your Professional Resume...</h3>
+                <p>Creating ATS-optimized content and formatting</p>
+            </div>
+        </div>
+
+        <!-- Success Toast -->
+        <div class="toast" id="toast">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage">Resume generated successfully!</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="resume-templates.js"></script>
+    <script src="resume-builder.js"></script>
+</body>
+</html> 

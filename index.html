@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional email template generator with customizable business email formats, signatures, and multiple tone options. Generate formal emails instantly.">
+    <meta name="keywords" content="email generator, business email, professional email, email template, formal email, email signature">
+    <meta name="author" content="Quick Email Response Generator">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Quick Email Response Generator - Professional Business Emails">
+    <meta property="og:description" content="Generate professional business emails with custom signatures and multiple templates instantly.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="Quick Email Response Generator">
+    <meta property="twitter:description" content="Professional email template generator for business communication.">
+    
+    <title>Quick Email Response Generator - Professional Business Email Templates</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" media="all">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232563eb'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z'/></svg>">
+    <script src="org-templates.js"></script>
+</head>
+<body>
+    <noscript>
+        <div style="background: #ff4444; color: white; padding: 1rem; text-align: center; font-weight: bold;">
+            <p>⚠️ JavaScript is required for this application to work properly.</p>
+            <p>Please enable JavaScript in your browser settings and refresh the page.</p>
+        </div>
+    </noscript>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-envelope"></i> Quick Email Response Generator</h1>
+                <p>Professional email templates for every business situation</p>
+                <button class="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Quick Access Templates -->
+            <section class="quick-access-section" id="quickAccessSection">
+                <h2>🚀 Quick Access Templates</h2>
+                <p class="section-description">Get started instantly with pre-configured templates for common scenarios</p>
+                <div class="quick-access-grid" id="quickAccessGrid">
+                    <!-- Quick access templates will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Premium Resume Builder -->
+            <section class="resume-builder-promo">
+                <div class="resume-promo-content">
+                    <div class="resume-promo-text">
+                        <h2>✨ Create Your Professional Resume with Ease</h2>
+                        <p>Build ATS-friendly, professional resumes in minutes with our smart template system. Perfect for freshers, experienced professionals, and internal applications.</p>
+                        <div class="resume-features">
+                            <span class="feature-tag">🎯 ATS Optimized</span>
+                            <span class="feature-tag">📱 Mobile Responsive</span>
+                            <span class="feature-tag">⚡ Instant PDF Download</span>
+                            <span class="feature-tag">🎨 Professional Templates</span>
+                        </div>
+                        <a href="resume-builder.html" class="resume-cta-button">
+                            <i class="fas fa-file-alt"></i>
+                            Build My Resume Now
+                            <span class="button-shine"></span>
+                        </a>
+                    </div>
+                    <div class="resume-promo-visual">
+                        <div class="resume-mockup">
+                            <div class="resume-preview-card">
+                                <div class="resume-header"></div>
+                                <div class="resume-content">
+                                    <div class="resume-line long"></div>
+                                    <div class="resume-line medium"></div>
+                                    <div class="resume-line short"></div>
+                                    <div class="resume-line long"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Organizational Templates -->
+            <section class="org-templates-section" id="orgTemplatesSection">
+                <h2>🏢 Organizational Templates</h2>
+                <p class="section-description">Professional templates specifically designed for your organization</p>
+                <div class="org-categories-grid">
+                    <div class="org-category-card" onclick="selectOrgCategory('hr', this)">
+                        <i class="fas fa-users"></i>
+                        <h3>HR Templates</h3>
+                        <p>Leave approvals, policy updates, announcements</p>
+                        <span class="template-count">2 templates</span>
+                    </div>
+                    <div class="org-category-card" onclick="selectOrgCategory('it', this)">
+                        <i class="fas fa-server"></i>
+                        <h3>IT Support</h3>
+                        <p>System maintenance, password resets, tech support</p>
+                        <span class="template-count">2 templates</span>
+                    </div>
+                    <div class="org-category-card" onclick="selectOrgCategory('management', this)">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Management</h3>
+                        <p>Team announcements, performance feedback</p>
+                        <span class="template-count">2 templates</span>
+                    </div>
+                    <div class="org-category-card" onclick="selectOrgCategory('client', this)">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Client Relations</h3>
+                        <p>Project updates, proposals, client communication</p>
+                        <span class="template-count">2 templates</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Template Categories -->
+            <section class="template-categories">
+                <h2>📧 General Email Templates</h2>
+                <p class="section-description">Standard business email templates for common situations</p>
+                <div class="category-grid">
+                    <div class="category-card" onclick="selectCategory('meeting', this)">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h3>Meeting Requests</h3>
+                        <p>Schedule meetings, follow-ups, and appointments</p>
+                    </div>
+                    <div class="category-card" onclick="selectCategory('followup', this)">
+                        <i class="fas fa-reply"></i>
+                        <h3>Follow-ups</h3>
+                        <p>Professional follow-up emails and reminders</p>
+                    </div>
+                    <div class="category-card" onclick="selectCategory('apology', this)">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Apologies & Delays</h3>
+                        <p>Handle delays and apologize professionally</p>
+                    </div>
+                    <div class="category-card" onclick="selectCategory('thankyou', this)">
+                        <i class="fas fa-heart"></i>
+                        <h3>Thank You</h3>
+                        <p>Express gratitude and appreciation</p>
+                    </div>
+                    <div class="category-card" onclick="selectCategory('status', this)">
+                        <i class="fas fa-info-circle"></i>
+                        <h3>Status Updates</h3>
+                        <p>Project updates and progress reports</p>
+                    </div>
+                    <div class="category-card" onclick="selectCategory('introduction', this)">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Introductions</h3>
+                        <p>New team member and client introductions</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Template Selection -->
+            <section class="template-selection" id="templateSelection" style="display: none;">
+                <h2>Choose Specific Template</h2>
+                <div class="template-list" id="templateList">
+                    <!-- Templates will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Form Section -->
+            <section class="form-section" id="formSection" style="display: none;">
+                <h2>Fill in Details</h2>
+                <form class="email-form" id="emailForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="senderName">Your Name *</label>
+                            <input type="text" id="senderName" name="senderName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderTitle">Your Title</label>
+                            <input type="text" id="senderTitle" name="senderTitle" placeholder="e.g., Project Manager">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="recipientName">Recipient Name *</label>
+                            <input type="text" id="recipientName" name="recipientName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company/Organization</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                    </div>
+                    
+                    <!-- Professional Signature Details -->
+                    <div style="margin: 1.5rem 0; padding: 1rem; background: var(--background-color); border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                        <h4 style="margin: 0 0 0.5rem 0; color: var(--primary-color); font-size: 1rem;">
+                            <i class="fas fa-signature"></i> Professional Signature Details
+                        </h4>
+                        <p style="margin: 0 0 0.5rem 0; font-size: 0.85rem; color: var(--text-secondary);">
+                            These details will be automatically added to your email signature
+                        </p>
+                        <div style="font-size: 0.75rem; color: var(--text-secondary); font-style: italic; background: rgba(37, 99, 235, 0.05); padding: 0.5rem; border-radius: 4px;">
+                            <strong>Preview format:</strong><br>
+                            Thanks & Regards,<br>
+                            ABC<br>
+                            POSITION<br>
+                            IT Department<br>
+                            EMP - 1111111<br>
+                            +91 9978787879
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="empId">Employee ID</label>
+                            <input type="text" id="empId" name="empId" placeholder="e.g., 2392755">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactNo">Contact Number</label>
+                            <input type="text" id="contactNo" name="contactNo" placeholder="e.g., +91 9915857465">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="department">Department</label>
+                            <input type="text" id="department" name="department" placeholder="e.g., IT Department">
+                        </div>
+                        <div class="form-group">
+                            <!-- Empty space for better layout alignment -->
+                        </div>
+                    </div>
+                    <div id="dynamicFields">
+                        <!-- Dynamic fields will be added based on template -->
+                    </div>
+                    <div class="form-group">
+                        <label for="tone">Email Tone</label>
+                        <select id="tone" name="tone">
+                            <option value="formal">Formal</option>
+                            <option value="professional">Professional</option>
+                            <option value="friendly">Friendly Professional</option>
+                        </select>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Preview Section -->
+            <section class="preview-section" id="previewSection" style="display: none;">
+                <h2>Email Preview</h2>
+                <div class="email-preview">
+                    <div class="email-header">
+                        <div class="email-field">
+                            <strong>Subject:</strong> <span id="previewSubject"></span>
+                        </div>
+                    </div>
+                    <div class="email-body">
+                        <div id="previewContent"></div>
+                    </div>
+                    <div class="email-actions">
+                        <button class="btn btn-primary" onclick="copyEmail()" aria-label="Copy email to clipboard">
+                            <i class="fas fa-copy" aria-hidden="true"></i> Copy Email
+                        </button>
+                        <button class="btn btn-secondary" onclick="saveTemplate()" aria-label="Save template for later use">
+                            <i class="fas fa-save" aria-hidden="true"></i> Save Template
+                        </button>
+                        <button class="btn btn-info" onclick="generateNew()" aria-label="Start over with new email">
+                            <i class="fas fa-plus" aria-hidden="true"></i> Generate New
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Templates -->
+            <section class="recent-templates" id="recentTemplates" style="display: none;">
+                <h2>Recent Templates</h2>
+                <div class="recent-list" id="recentList">
+                    <!-- Recent templates will be populated -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Quick Email Response Generator. Professional communication made easy.</p>
+        </footer>
+
+        <!-- Success Toast -->
+        <div class="toast" id="toast">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage">Email copied to clipboard!</span>
+        </div>
+
+        <!-- Cookie Consent Banner -->
+        <div class="cookie-consent" id="cookieConsent">
+            <div class="cookie-content">
+                <div class="cookie-text">
+                    <h4><i class="fas fa-cookie-bite"></i> Privacy & Data Storage</h4>
+                    <p>We can save your email templates and preferences locally on your device for a better experience. Your data never leaves your browser.</p>
+                </div>
+                <div class="cookie-actions">
+                    <button class="btn btn-primary" onclick="acceptCookies()">
+                        <i class="fas fa-check"></i> Allow Storage
+                    </button>
+                    <button class="btn btn-secondary" onclick="declineCookies()">
+                        <i class="fas fa-times"></i> No Storage
+                    </button>
+                    <button class="cookie-info-btn" onclick="showPrivacyInfo()">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy Info Modal -->
+        <div class="privacy-modal" id="privacyModal">
+            <div class="privacy-modal-content">
+                <div class="privacy-modal-header">
+                    <h3><i class="fas fa-shield-alt"></i> Privacy Information</h3>
+                    <button class="close-modal" onclick="closePrivacyInfo()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="privacy-modal-body">
+                    <h4>What We Store:</h4>
+                    <ul>
+                        <li><strong>Email Templates:</strong> Your recent and saved email templates</li>
+                        <li><strong>Form Data:</strong> Your name, title, and signature details for convenience</li>
+                        <li><strong>Theme Preference:</strong> Your dark/light mode choice</li>
+                    </ul>
+                    
+                    <h4>Privacy Protection:</h4>
+                    <ul>
+                        <li>✅ <strong>Local Storage Only:</strong> Data stays on your device</li>
+                        <li>✅ <strong>No Cloud Storage:</strong> Nothing sent to external servers</li>
+                        <li>✅ <strong>No Tracking:</strong> No analytics or monitoring</li>
+                        <li>✅ <strong>Easy Deletion:</strong> Clear data anytime in settings</li>
+                    </ul>
+                    
+                    <h4>Without Storage:</h4>
+                    <p>You can still use all features! You'll just need to re-enter your details each time and won't have access to recent templates.</p>
+                </div>
+                <div class="privacy-modal-footer">
+                    <button class="btn btn-primary" onclick="acceptCookies(); closePrivacyInfo();">
+                        <i class="fas fa-check"></i> Accept & Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integration Examples - Copy & Paste Ready</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .example {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .example h3 {
+            color: #9333ea;
+            margin-top: 0;
+        }
+        .code {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+            margin: 10px 0;
+            position: relative;
+        }
+        .copy-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #9333ea;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .demo {
+            border: 2px dashed #9333ea;
+            padding: 20px;
+            margin: 10px 0;
+            text-align: center;
+            background: #faf5ff;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔌 Integration Examples - Copy & Paste Ready</h1>
+    <p>Choose the integration method that works best for your website:</p>
+
+    <!-- Method 1: Simple Link -->
+    <div class="example">
+        <h3>1. Simple Anchor Link (Easiest)</h3>
+        <p>Just copy and paste this HTML anywhere on your website:</p>
+        <div class="code">
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+&lt;a href="https://yoursite.com/resume-builder.html" 
+   target="_blank" 
+   style="background: linear-gradient(135deg, #9333ea, #4f46e5); 
+          color: white; 
+          padding: 12px 24px; 
+          text-decoration: none; 
+          border-radius: 8px; 
+          font-weight: 600; 
+          display: inline-block;
+          transition: all 0.3s ease;"
+   onmouseover="this.style.transform='scale(1.05)'"
+   onmouseout="this.style.transform='scale(1)'">
+    📄 Create Professional Resume
+&lt;/a&gt;
+        </div>
+        <div class="demo">
+            <a href="resume-builder.html" target="_blank" style="background: linear-gradient(135deg, #9333ea, #4f46e5); color: white; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: 600; display: inline-block; transition: all 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">📄 Create Professional Resume</a>
+        </div>
+    </div>
+
+    <!-- Method 2: Embedded Widget -->
+    <div class="example">
+        <h3>2. Embedded Widget (Seamless)</h3>
+        <p>Embed the resume builder directly in your page:</p>
+        <div class="code">
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+&lt;div style="width: 100%; height: 600px; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.15);"&gt;
+    &lt;iframe src="https://yoursite.com/resume-builder.html" 
+            width="100%" 
+            height="100%" 
+            frameborder="0" 
+            style="border: none;"&gt;
+    &lt;/iframe&gt;
+&lt;/div&gt;
+        </div>
+        <div class="demo">
+            <iframe src="resume-builder.html" width="100%" height="400" frameborder="0" style="border: none; border-radius: 8px;"></iframe>
+        </div>
+    </div>
+
+    <!-- Method 3: JavaScript Widget -->
+    <div class="example">
+        <h3>3. JavaScript Widget (Auto-Initialize)</h3>
+        <p>Add this script tag and it will automatically create a button:</p>
+        <div class="code">
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+&lt;script src="https://yoursite.com/resume-widget.js" 
+        data-auto-init="true"
+        data-type="button"
+        data-button-text="🚀 Build My Resume"
+        data-container="#resume-button-container"&gt;&lt;/script&gt;
+
+&lt;div id="resume-button-container"&gt;&lt;/div&gt;
+        </div>
+        <div class="demo">
+            <div id="demo-container">
+                <button style="background: linear-gradient(135deg, #9333ea, #4f46e5); color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">🚀 Build My Resume</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Method 4: Modal Popup -->
+    <div class="example">
+        <h3>4. Modal Popup (Professional)</h3>
+        <p>Button that opens resume builder in a modal overlay:</p>
+        <div class="code">
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+&lt;button onclick="openResumeModal()" 
+        style="background: linear-gradient(135deg, #9333ea, #4f46e5); 
+               color: white; 
+               padding: 12px 24px; 
+               border: none; 
+               border-radius: 8px; 
+               font-weight: 600; 
+               cursor: pointer;"&gt;
+    📝 Create Resume
+&lt;/button&gt;
+
+&lt;div id="resumeModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8);" onclick="if(event.target===this) closeResumeModal()"&gt;
+    &lt;div style="position: relative; margin: 2% auto; width: 95%; max-width: 1200px; height: 90%; background: white; border-radius: 12px; overflow: hidden;"&gt;
+        &lt;button onclick="closeResumeModal()" style="position: absolute; top: 10px; right: 15px; background: none; border: none; font-size: 28px; cursor: pointer; z-index: 10001;"&gt;&times;&lt;/button&gt;
+        &lt;iframe src="https://yoursite.com/resume-builder.html" width="100%" height="100%" frameborder="0"&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+function openResumeModal() {
+    document.getElementById('resumeModal').style.display = 'block';
+    document.body.style.overflow = 'hidden';
+}
+
+function closeResumeModal() {
+    document.getElementById('resumeModal').style.display = 'none';
+    document.body.style.overflow = 'auto';
+}
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeResumeModal();
+});
+&lt;/script&gt;
+        </div>
+        <div class="demo">
+            <button onclick="openDemoModal()" style="background: linear-gradient(135deg, #9333ea, #4f46e5); color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">📝 Create Resume (Demo)</button>
+        </div>
+    </div>
+
+    <!-- Method 5: WordPress Shortcode -->
+    <div class="example">
+        <h3>5. WordPress Shortcode (Plugin)</h3>
+        <p>If you're using WordPress, install the plugin and use these shortcodes:</p>
+        <div class="code">
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+[resume_builder]
+[resume_builder type="embed" height="700"]
+[resume_builder type="modal" text="Build Resume Now"]
+[email_generator]
+[email_generator type="embed"]
+        </div>
+        <div class="demo">
+            <p><strong>WordPress Users:</strong> Upload the plugin file to your plugins directory and activate it!</p>
+        </div>
+    </div>
+
+    <!-- Method 6: Custom CSS Styling -->
+    <div class="example">
+        <h3>6. Custom Styled Buttons</h3>
+        <p>Customize the appearance to match your website:</p>
+        <div class="code">
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+&lt;style&gt;
+.custom-resume-btn {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.custom-resume-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+&lt;/style&gt;
+
+&lt;a href="https://yoursite.com/resume-builder.html" 
+   class="custom-resume-btn" 
+   target="_blank"&gt;
+    ⚡ Build Resume
+&lt;/a&gt;
+        </div>
+        <div class="demo">
+            <a href="resume-builder.html" target="_blank" style="background: linear-gradient(45deg, #ff6b6b, #4ecdc4); color: white; padding: 15px 30px; border: none; border-radius: 25px; font-size: 16px; font-weight: bold; text-decoration: none; display: inline-block; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 6px 20px rgba(0,0,0,0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 15px rgba(0,0,0,0.2)'">⚡ Build Resume</a>
+        </div>
+    </div>
+
+    <!-- Quick Setup Guide -->
+    <div class="example">
+        <h3>🚀 Quick Setup Guide</h3>
+        <ol>
+            <li><strong>Upload Files:</strong> Upload all resume builder files to your website</li>
+            <li><strong>Update URLs:</strong> Replace "https://yoursite.com" with your actual domain</li>
+            <li><strong>Choose Method:</strong> Pick the integration method that suits your needs</li>
+            <li><strong>Copy Code:</strong> Use the copy buttons above to get the code</li>
+            <li><strong>Paste & Test:</strong> Add to your website and test functionality</li>
+            <li><strong>Customize:</strong> Adjust colors, text, and styling as needed</li>
+        </ol>
+
+        <h4>📁 Required Files:</h4>
+        <ul>
+            <li>resume-builder.html</li>
+            <li>resume-styles.css</li>
+            <li>resume-builder.js</li>
+            <li>resume-templates.js</li>
+            <li>index.html (for email generator)</li>
+            <li>styles.css</li>
+            <li>script.js</li>
+            <li>org-templates.js</li>
+        </ul>
+
+        <h4>⚠️ Important Notes:</h4>
+        <ul>
+            <li>Ensure all files are uploaded to the same directory</li>
+            <li>Use HTTPS for PDF download functionality</li>
+            <li>Test on mobile devices for responsiveness</li>
+            <li>Customize colors to match your brand</li>
+        </ul>
+    </div>
+
+    <!-- Demo Modal -->
+    <div id="demoModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8);" onclick="if(event.target===this) closeDemoModal()">
+        <div style="position: relative; margin: 2% auto; width: 95%; max-width: 1200px; height: 90%; background: white; border-radius: 12px; overflow: hidden;">
+            <button onclick="closeDemoModal()" style="position: absolute; top: 10px; right: 15px; background: none; border: none; font-size: 28px; cursor: pointer; z-index: 10001;">&times;</button>
+            <iframe src="resume-builder.html" width="100%" height="100%" frameborder="0"></iframe>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(button) {
+            const codeBlock = button.parentElement;
+            const code = codeBlock.textContent.replace('Copy', '').trim();
+            
+            navigator.clipboard.writeText(code).then(function() {
+                button.textContent = 'Copied!';
+                button.style.background = '#10b981';
+                setTimeout(function() {
+                    button.textContent = 'Copy';
+                    button.style.background = '#9333ea';
+                }, 2000);
+            });
+        }
+
+        function openDemoModal() {
+            document.getElementById('demoModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDemoModal() {
+            document.getElementById('demoModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeDemoModal();
+        });
+    </script>
+</body>
+</html> 
